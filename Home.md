@@ -35,4 +35,5 @@ Warri weeddu takka
 Qabatee duude gurri 
 Harras san weeddisa 
 Biraa fagaate barri
+****
 (Http://walaloo)Welcome to the walaloo wiki!
